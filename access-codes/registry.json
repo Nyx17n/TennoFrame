@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-11-28T13:36:02.408Z",
+  "updatedAtIso": "2026-11-28T13:36:24.363Z",
   "entries": [
     {
       "id": "ADBD-8W47",
@@ -21,7 +21,7 @@
   ],
   "signatureEd25519": "sXek7HZ9YtRZ15Nhdyuqvxk4o2Vg1Pai3GF5UGCg7e0TdgTrgAREjE9Ko9WbMplCNjIvbdb6O7ifn+FMapAiAQ==",
   "announcement": {
-    "id": "ann-Q6M8UM",
+    "id": "ann-mx0gen8j-K732",
     "enabled": true,
     "severity": "info",
     "displayMode": "once-per-id",
@@ -30,7 +30,7 @@
     "body": "",
     "ctaLabel": "",
     "ctaTarget": "",
-    "updatedAtSec": 1795872962,
+    "updatedAtSec": 1795872984,
     "tweetEmbed": {
       "tweetUrl": "https://x.com/PlayWarframe/status/2126396612817678370",
       "authorName": "WARFRAME",
@@ -42,5 +42,5 @@
       "videoPosterPath": "amplify_video_thumb/2126396399956684800/img/Y4t4KjoIaAGqoS7K.jpg"
     }
   },
-  "announcementSignatureEd25519": "pvqeKpSqIxoN1Ct3ot8+A3J9jnzarGx887l9V5eW6J5LFpNaE93km8RVyU/PBF5wtZraetyqTYBgodZ9cZukAw=="
+  "announcementSignatureEd25519": "P5NQDLlmJVJATFTCyU1nelULaooQBT2BJ0ymFHAowUxGpjkQTO4uVdkRIzPKkXGcryMo8b3rICp9uGcYvUdABQ=="
 }
