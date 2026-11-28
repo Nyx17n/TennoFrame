@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-11-28T13:35:54.645Z",
+  "updatedAtIso": "2026-11-28T13:36:02.408Z",
   "entries": [
     {
       "id": "ADBD-8W47",
@@ -30,7 +30,7 @@
     "body": "",
     "ctaLabel": "",
     "ctaTarget": "",
-    "updatedAtSec": 1795872954,
+    "updatedAtSec": 1795872962,
     "tweetEmbed": {
       "tweetUrl": "https://x.com/PlayWarframe/status/2126396612817678370",
       "authorName": "WARFRAME",
@@ -42,5 +42,5 @@
       "videoPosterPath": "amplify_video_thumb/2126396399956684800/img/Y4t4KjoIaAGqoS7K.jpg"
     }
   },
-  "announcementSignatureEd25519": "3c1p/ADANgt0/qOz+ll+vdl20Ws8RFLlQW1F88B1kTxummYmA6X+uquR2oImRekjpsPJEgRx+ijs5k6h+CNOCA=="
+  "announcementSignatureEd25519": "pvqeKpSqIxoN1Ct3ot8+A3J9jnzarGx887l9V5eW6J5LFpNaE93km8RVyU/PBF5wtZraetyqTYBgodZ9cZukAw=="
 }
