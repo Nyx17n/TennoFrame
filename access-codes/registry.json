@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-11-28T13:07:30.538Z",
+  "updatedAtIso": "2026-11-28T13:35:54.645Z",
   "entries": [
     {
       "id": "ADBD-8W47",
@@ -20,6 +20,27 @@
     }
   ],
   "signatureEd25519": "sXek7HZ9YtRZ15Nhdyuqvxk4o2Vg1Pai3GF5UGCg7e0TdgTrgAREjE9Ko9WbMplCNjIvbdb6O7ifn+FMapAiAQ==",
-  "announcement": null,
-  "announcementSignatureEd25519": null
+  "announcement": {
+    "id": "ann-Q6M8UM",
+    "enabled": true,
+    "severity": "info",
+    "displayMode": "once-per-id",
+    "badge": "ANNONCE OFFICIELLE",
+    "title": "Prepare to risk it all.",
+    "body": "",
+    "ctaLabel": "",
+    "ctaTarget": "",
+    "updatedAtSec": 1795872954,
+    "tweetEmbed": {
+      "tweetUrl": "https://x.com/PlayWarframe/status/2126396612817678370",
+      "authorName": "WARFRAME",
+      "authorHandle": "PlayWarframe",
+      "authorAvatarPath": "profile_images/2126396672158650368/SFSKn4zj_200x200.jpg",
+      "text": "Prepare to risk it all. \n\n#Warframe: Tau is coming to all platforms December 9. https://wrfr.me/tau",
+      "photoPaths": [],
+      "videoPath": "amplify_video/2126396399956684800/vid/avc1/1920x1080/B_LRZQywzeVoSWg8.mp4",
+      "videoPosterPath": "amplify_video_thumb/2126396399956684800/img/Y4t4KjoIaAGqoS7K.jpg"
+    }
+  },
+  "announcementSignatureEd25519": "3c1p/ADANgt0/qOz+ll+vdl20Ws8RFLlQW1F88B1kTxummYmA6X+uquR2oImRekjpsPJEgRx+ijs5k6h+CNOCA=="
 }
