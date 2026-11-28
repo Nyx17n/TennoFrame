@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-11-28T13:46:20.818Z",
+  "updatedAtIso": "2026-11-28T14:03:01.901Z",
   "entries": [
     {
       "id": "ADBD-8W47",
@@ -22,15 +22,15 @@
   "signatureEd25519": "sXek7HZ9YtRZ15Nhdyuqvxk4o2Vg1Pai3GF5UGCg7e0TdgTrgAREjE9Ko9WbMplCNjIvbdb6O7ifn+FMapAiAQ==",
   "announcement": {
     "id": "ann-mx0grfgf-YRXX",
-    "enabled": true,
+    "enabled": false,
     "severity": "info",
     "displayMode": "once-per-id",
     "badge": "ANNONCE OFFICIELLE",
     "title": "Prepare to risk it all.",
-    "body": "",
+    "body": "Aucune annonce active.",
     "ctaLabel": "",
     "ctaTarget": "",
-    "updatedAtSec": 1795873580,
+    "updatedAtSec": 1795874581,
     "tweetEmbed": {
       "tweetUrl": "https://x.com/PlayWarframe/status/2126396612817678370",
       "authorName": "WARFRAME",
@@ -42,5 +42,5 @@
       "videoPosterPath": "amplify_video_thumb/2126396399956684800/img/Y4t4KjoIaAGqoS7K.jpg"
     }
   },
-  "announcementSignatureEd25519": "dyZhGyQoiLxH5fp/Q4hePki9X7LR9e2wBUGed9pZKV803XKMaWDnKZJvwPI7fYxtQWAiioRyZw0lZLGQJV8HCQ=="
+  "announcementSignatureEd25519": "P3q74aJ6jps0MOukKEepSpdBtMe/izumjYHR69LnQ+5LY2p7F5d2lmcK7Dt+yTqPPxYRgWLDBygv+c5js9cOBQ=="
 }
