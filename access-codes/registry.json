@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-11-28T14:18:54.843Z",
+  "updatedAtIso": "2026-11-29T12:58:16.353Z",
   "entries": [
     {
       "id": "ADBD-8W47",
@@ -21,7 +21,7 @@
   ],
   "signatureEd25519": "sXek7HZ9YtRZ15Nhdyuqvxk4o2Vg1Pai3GF5UGCg7e0TdgTrgAREjE9Ko9WbMplCNjIvbdb6O7ifn+FMapAiAQ==",
   "announcement": {
-    "id": "ann-mx0hxb6u-S4UR",
+    "id": "ann-mx1uhgg9-B9C9",
     "enabled": true,
     "severity": "info",
     "displayMode": "once-per-id",
@@ -30,7 +30,7 @@
     "body": "",
     "ctaLabel": "",
     "ctaTarget": "",
-    "updatedAtSec": 1795875534,
+    "updatedAtSec": 1795957096,
     "tweetEmbed": {
       "tweetUrl": "https://x.com/PlayWarframe/status/2126396612817678370",
       "authorName": "WARFRAME",
@@ -42,10 +42,10 @@
       "videoPosterPath": "amplify_video_thumb/2126396399956684800/img/Y4t4KjoIaAGqoS7K.jpg"
     }
   },
-  "announcementSignatureEd25519": "U1wjNZU+KepCnHyQG869Q+OqSskc6wAAIFs2fsvk3OAJLnf0UMCMBI/olBcIMfT5fPZvs8Mf3XCQpcmJP3fODQ==",
+  "announcementSignatureEd25519": "Fhh7M8I3sQB2irlkXVwhzPxhZfIaBtXfcjT82bSjFva2rgGhAAH1NUzEU1mDy6ucylQ7FbLAq6KBZesfij0yAw==",
   "announcements": [
     {
-      "id": "ann-mx0hxb6u-S4UR",
+      "id": "ann-mx1uhgg9-B9C9",
       "enabled": true,
       "severity": "info",
       "displayMode": "once-per-id",
@@ -54,7 +54,7 @@
       "body": "",
       "ctaLabel": "",
       "ctaTarget": "",
-      "updatedAtSec": 1795875534,
+      "updatedAtSec": 1795957096,
       "tweetEmbed": {
         "tweetUrl": "https://x.com/PlayWarframe/status/2126396612817678370",
         "authorName": "WARFRAME",
@@ -67,7 +67,7 @@
       }
     },
     {
-      "id": "ann-mx0hxb6v-V5YM",
+      "id": "ann-mx1uhgg9-ZFPF",
       "enabled": true,
       "severity": "info",
       "displayMode": "once-per-id",
@@ -76,7 +76,7 @@
       "body": "",
       "ctaLabel": "",
       "ctaTarget": "",
-      "updatedAtSec": 1795875534,
+      "updatedAtSec": 1795957096,
       "tweetEmbed": {
         "tweetUrl": "https://x.com/PlayWarframe/status/2126451049934233980",
         "authorName": "WARFRAME",
@@ -91,5 +91,5 @@
       }
     }
   ],
-  "announcementsSignatureEd25519": "QCe1aUCKIHn64qH+HwFtGXSbCWC0Di07kQDK23HMqBTivR1vjxDjV9WtkIElVyX+lfL3IKp6vrshzk01Og4yDQ=="
+  "announcementsSignatureEd25519": "IE/T+bSwPPDAni705TSpciOydkY6idDptSV09DVuvVd+4j7WXwNXWFv3RpNN2gxZ3PNoxQXysz2YdI9U87+zAA=="
 }
